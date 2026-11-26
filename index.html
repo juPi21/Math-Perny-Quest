@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MathPerny — Головна</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-layout">
+    <!-- Ліва бічна панель -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="Perny logo.png" alt="Логотип MathPerny" class="brand-logo">
+        <h1 class="brand-title">MathPerny</h1>
+        <p class="brand-subtitle">Твій ігровий провідник у світ математики</p>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active">🏠 Головна</a>
+        <a href="#" class="nav-item">📖 Уроки</a>
+        <a href="#" class="nav-item" onclick="openQuest(); return false;">🚩 Квести</a>
+        <a href="#" class="nav-item">🏆 Досягнення</a>
+        <a href="#" class="nav-item">🏪 Магазин</a>
+        <a href="#" class="nav-item">👤 Профіль</a>
+      </nav>
+
+      <div class="sidebar-quote">
+        «Маленькі кроки ведуть до великих результатів!»
+      </div>
+    </aside>
+
+    <!-- Основна робоча область -->
+    <main class="main-content">
+
+      <!-- Верхній банер з маскотом та карткою профілю -->
+      <header class="hero-banner">
+        <div class="mascot-area">
+          <img src="mascot.png" alt="Маскот Перні" class="mascot-img">
+          <div class="speech-bubble">
+            <strong>Привіт, я Перні!</strong>
+            <p>Готовий до нових математичних пригод?</p>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <div class="avatar-placeholder">👤</div>
+            <div class="user-info">
+              <h2>Гравець</h2>
+              <span class="user-level">Рівень 67 — Дослідник</span>
+            </div>
+          </div>
+
+          <div class="xp-section">
+            <div class="xp-text">
+              <span>⭐ 420 / 600 XP</span>
+              <span>70%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 70%;"></div>
+            </div>
+          </div>
+
+          <div class="coins-badge">
+            <span class="coin-icon">П</span>
+            <span>Перні Coins: <strong>350</strong></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Сітка віджетів -->
+      <div class="dashboard-grid">
+
+        <!-- Ліва колонка -->
+        <div class="left-column">
+
+          <!-- Блок: Продовжити навчання -->
+          <section class="card">
+            <h3 class="card-title">📖 Продовжити навчання</h3>
+            <div class="continue-box">
+              <div class="topic-icon">1/2</div>
+              <div class="topic-details">
+                <h4>Дроби</h4>
+                <p>Продовжуй вивчати тему дробів і виконуй завдання.</p>
+                <div class="progress-row">
+                  <div class="progress-bar small">
+                    <div class="progress-fill" style="width: 75%;"></div>
+                  </div>
+                  <span class="percent">75%</span>
+                </div>
+              </div>
+              <button class="btn-primary">Продовжити урок →</button>
+            </div>
+          </section>
+
+          <!-- Блок: Доступні квести -->
+          <section class="card">
+            <div class="card-header">
+              <h3 class="card-title">🚩 Доступні квести</h3>
+              <a href="#" class="link-all" onclick="openQuest(); return false;">Всі квести →</a>
+            </div>
+            <div class="quests-grid">
+              <div class="quest-item clickable-quest" onclick="openQuest()">
+                <div>
+                  <h4>Порятунок Перні</h4>
+                  <span class="tag">Квест • 5 рівнів</span>
+                  <div class="reward">+240 XP &nbsp; 🟡 50</div>
+                </div>
+                <button type="button" class="btn-start-quest">Почати квест →</button>
+              </div>
+              <div class="quest-item">
+                <div>
+                  <h4>Number Challenge</h4>
+                  <span class="tag">Квест</span>
+                  <div class="reward">+150 XP &nbsp; 🟡 30</div>
+                </div>
+              </div>
+              <div class="quest-item">
+                <div>
+                  <h4>Speed Math</h4>
+                  <span class="tag">Квест</span>
+                  <div class="reward">+100 XP &nbsp; 🟡 20</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Блок: Досягнення -->
+          <section class="card">
+            <div class="card-header">
+              <h3 class="card-title">🏆 Досягнення</h3>
+              <a href="#" class="link-all">Всі досягнення →</a>
+            </div>
+            <div class="achievements-grid">
+              <div class="ach-item unlocked">
+                <div class="ach-badge blue">🎓</div>
+                <strong>First Step</strong>
+                <span>Перший урок</span>
+              </div>
+              <div class="ach-item unlocked">
+                <div class="ach-badge orange">🔥</div>
+                <strong>7-Day Streak</strong>
+                <span>7 днів поспіль</span>
+              </div>
+              <div class="ach-item unlocked">
+                <div class="ach-badge red">🎯</div>
+                <strong>Perfect 10</strong>
+                <span>10 правильних підряд</span>
+              </div>
+              <div class="ach-item unlocked">
+                <div class="ach-badge green">🧩</div>
+                <strong>Equation Master</strong>
+                <span>20 рівнянь</span>
+              </div>
+              <div class="ach-item locked">
+                <div class="ach-badge gray">🔒</div>
+                <strong>Speed Solver</strong>
+                <span>10 швидких відповідей</span>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Права колонка -->
+        <div class="right-column">
+
+          <!-- Блок: Прогрес -->
+          <section class="card">
+            <h3 class="card-title">🕒 Прогрес</h3>
+            <div class="stats-grid">
+              <div class="stat-box"></div>
+              <div class="stat-box"></div>
+              <div class="stat-box"></div>
+              <div class="stat-box"></div>
+              <div class="stat-box"></div>
+              <div class="stat-box"></div>
+            </div>
+          </section>
+
+          <!-- Блок: Сьогоднішні місії -->
+          <section class="card">
+            <div class="card-header">
+              <h3 class="card-title">🎯 Сьогоднішні місії</h3>
+              <a href="#" class="link-all">Всі місії →</a>
+            </div>
+            <ul class="missions-list">
+              <li class="mission done">
+                <span>✅ Виконай 3 завдання</span>
+                <span class="reward-small">+25 XP</span>
+              </li>
+              <li class="mission">
+                <span>⚪ Пройди короткий урок</span>
+                <span class="reward-small">+20 XP</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Блок: Магазин -->
+          <section class="card">
+            <div class="card-header">
+              <h3 class="card-title">🏪 Магазин</h3>
+              <a href="#" class="link-all">Всі товари →</a>
+            </div>
+            <div class="shop-grid">
+              <div class="shop-item">
+                <div class="item-icon">🎩</div>
+                <p>Капелюх для Перні</p>
+                <span class="price">🟡 100</span>
+                <button class="btn-buy">Купити</button>
+              </div>
+              <div class="shop-item">
+                <div class="item-icon">🕶️</div>
+                <p>Стильні окуляри</p>
+                <span class="price">🟡 150</span>
+                <button class="btn-buy">Купити</button>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Модальне вікно квесту "Порятунок Перні" -->
+  <div id="questModal" class="modal-overlay">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeQuest()">✕</button>
+
+      <div class="quest-header">
+        <span class="quest-badge">Квест: Порятунок Перні</span>
+        <div class="steps-indicator" id="stepsIndicator">
+          <span class="step active">1</span>
+          <span class="step">2</span>
+          <span class="step">3</span>
+          <span class="step">4</span>
+          <span class="step">5</span>
+        </div>
+      </div>
+
+      <div class="story-box" id="storyBox">
+        😈 <strong>Дробеншмирц</strong> викрав Перні та зачинив його у Математичній фортеці! Розв'яжи 5 послідовних завдань, щоб підібрати коди до всіх дверей і звільнити друга.
+      </div>
+
+      <div id="taskContainer">
+        <div class="level-meta">
+          <h3 id="levelTitle">Рівень 1: Знайди невідоме</h3>
+          <span class="level-xp" id="levelXp">+20 XP</span>
+        </div>
+
+        <p class="task-desc" id="taskDesc"></p>
+        <div class="math-problem" id="mathProblem"></div>
+
+        <div class="answer-group">
+          <input type="number" id="userAnswer" placeholder="Введи відповідь..." onkeydown="if(event.key==='Enter') checkAnswer()">
+          <button type="button" class="btn-primary" onclick="checkAnswer()">Перевірити код</button>
+        </div>
+
+        <p id="feedbackMsg" class="feedback-msg"></p>
+      </div>
+
+      <div id="victoryContainer" class="victory-box" style="display: none;">
+        <div class="victory-icon">🎉🏆</div>
+        <h2>Ти здолав Дробеншмирца!</h2>
+        <p>Перні врятовано з Математичної фортеці! «Дякую, що врятував мене!»</p>
+        <div class="victory-rewards">
+          <span>⭐ +240 XP</span>
+          <span>🟡 +50 Монет</span>
+          <span>🏅 Значок «Герой Рівнянь»</span>
+        </div>
+        <button type="button" class="btn-primary" onclick="closeQuest()">Забрати нагороду</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="quest.js"></script>
+
+</body>
+</html>
